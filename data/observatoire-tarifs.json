@@ -1,5 +1,5 @@
 {
-  "genere": "2026-11-01T06:01:59.535Z",
+  "genere": "2026-12-01T06:02:00.136Z",
   "methode": "Releves des pages tarifaires publiques. Historique reconstitue depuis les archives publiques du web, releve courant depuis les pages en ligne. Chaque prix est date du jour ou la page a ete constatee.",
   "banques": {
     "qonto": {
@@ -397,6 +397,34 @@
               "cible": "independant"
             }
           ]
+        },
+        {
+          "date": "2026-12-01",
+          "periode": "202612",
+          "source": "direct",
+          "urlReleve": "https://qonto.com/fr/pricing",
+          "confiance": "haute",
+          "remarque": "Les offres sont clairement définies avec des prix explicites.",
+          "offres": [
+            {
+              "nom": "Basic",
+              "prixMensuelEuros": 9,
+              "engagement": "annuel",
+              "cible": "independant"
+            },
+            {
+              "nom": "Smart",
+              "prixMensuelEuros": 19,
+              "engagement": "annuel",
+              "cible": "independant"
+            },
+            {
+              "nom": "Premium",
+              "prixMensuelEuros": 39,
+              "engagement": "annuel",
+              "cible": "independant"
+            }
+          ]
         }
       ]
     },
@@ -733,6 +761,40 @@
           "urlReleve": "https://www.shine.fr/tarifs/",
           "confiance": "haute",
           "remarque": "Les offres sont clairement définies avec des prix explicites.",
+          "offres": [
+            {
+              "nom": "Start",
+              "prixMensuelEuros": 9,
+              "engagement": "mensuel",
+              "cible": "independant"
+            },
+            {
+              "nom": "Plus",
+              "prixMensuelEuros": 20,
+              "engagement": "mensuel",
+              "cible": "independant"
+            },
+            {
+              "nom": "Business",
+              "prixMensuelEuros": 45,
+              "engagement": "mensuel",
+              "cible": "societe"
+            },
+            {
+              "nom": "Free",
+              "prixMensuelEuros": 0,
+              "engagement": "mensuel",
+              "cible": "independant"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "periode": "202612",
+          "source": "direct",
+          "urlReleve": "https://www.shine.fr/tarifs/",
+          "confiance": "basse",
+          "remarque": "Les offres sont répétées et certaines informations sont ambiguës.",
           "offres": [
             {
               "nom": "Start",
@@ -1363,6 +1425,40 @@
               "cible": "societe"
             }
           ]
+        },
+        {
+          "date": "2026-12-01",
+          "periode": "202612",
+          "source": "direct",
+          "urlReleve": "https://www.indy.fr/prix",
+          "confiance": "basse",
+          "remarque": "Les offres sont ambiguës et les cibles ne sont pas clairement définies.",
+          "offres": [
+            {
+              "nom": "Essentiel",
+              "prixMensuelEuros": 0,
+              "engagement": "inconnu",
+              "cible": "independant"
+            },
+            {
+              "nom": "Plus",
+              "prixMensuelEuros": 9,
+              "engagement": "inconnu",
+              "cible": "independant"
+            },
+            {
+              "nom": "Autonomie",
+              "prixMensuelEuros": 22,
+              "engagement": "inconnu",
+              "cible": "independant"
+            },
+            {
+              "nom": "Sérénité",
+              "prixMensuelEuros": 71,
+              "engagement": "inconnu",
+              "cible": "independant"
+            }
+          ]
         }
       ]
     },
@@ -1649,6 +1745,34 @@
               "cible": "independant"
             }
           ]
+        },
+        {
+          "date": "2026-12-01",
+          "periode": "202612",
+          "source": "direct",
+          "urlReleve": "https://www.blank.app/tarifs",
+          "confiance": "haute",
+          "remarque": "Les offres sont clairement définies avec des prix explicites.",
+          "offres": [
+            {
+              "nom": "Simple",
+              "prixMensuelEuros": 6,
+              "engagement": "mensuel",
+              "cible": "independant"
+            },
+            {
+              "nom": "Confort",
+              "prixMensuelEuros": 17,
+              "engagement": "mensuel",
+              "cible": "independant"
+            },
+            {
+              "nom": "Complète",
+              "prixMensuelEuros": 39,
+              "engagement": "mensuel",
+              "cible": "independant"
+            }
+          ]
         }
       ]
     },
@@ -1895,6 +2019,34 @@
               "prixMensuelEuros": 17,
               "engagement": "mensuel",
               "cible": "independant"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "periode": "202612",
+          "source": "direct",
+          "urlReleve": "https://propulsebyca.fr/tarifs",
+          "confiance": "basse",
+          "remarque": "Les offres sont ambiguës et il y a des variations de prix non clarifiées.",
+          "offres": [
+            {
+              "nom": "Liberté",
+              "prixMensuelEuros": 10,
+              "engagement": "inconnu",
+              "cible": "independant"
+            },
+            {
+              "nom": "Essentiel",
+              "prixMensuelEuros": 25,
+              "engagement": "inconnu",
+              "cible": "independant"
+            },
+            {
+              "nom": "Intégral",
+              "prixMensuelEuros": 75,
+              "engagement": "inconnu",
+              "cible": "societe"
             }
           ]
         }
@@ -2555,6 +2707,46 @@
               "cible": "inconnu"
             }
           ]
+        },
+        {
+          "date": "2026-12-01",
+          "periode": "202612",
+          "source": "direct",
+          "urlReleve": "https://finom.co/fr-fr/pricing/",
+          "confiance": "basse",
+          "remarque": "Les offres ne sont pas clairement distinguées par engagement ou cible.",
+          "offres": [
+            {
+              "nom": "Solo",
+              "prixMensuelEuros": 0,
+              "engagement": "inconnu",
+              "cible": "independant"
+            },
+            {
+              "nom": "Basic",
+              "prixMensuelEuros": 21,
+              "engagement": "inconnu",
+              "cible": "independant"
+            },
+            {
+              "nom": "Smart",
+              "prixMensuelEuros": 45,
+              "engagement": "inconnu",
+              "cible": "inconnu"
+            },
+            {
+              "nom": "Pro",
+              "prixMensuelEuros": 149,
+              "engagement": "inconnu",
+              "cible": "inconnu"
+            },
+            {
+              "nom": "Grow",
+              "prixMensuelEuros": 339,
+              "engagement": "inconnu",
+              "cible": "inconnu"
+            }
+          ]
         }
       ]
     },
@@ -2861,6 +3053,34 @@
         {
           "date": "2026-11-01",
           "periode": "202611",
+          "source": "direct",
+          "urlReleve": "https://www.anyti.me/fr/tarifs",
+          "confiance": "basse",
+          "remarque": "Les offres sont ambiguës et il y a des répétitions dans les noms.",
+          "offres": [
+            {
+              "nom": "Start",
+              "prixMensuelEuros": 14.5,
+              "engagement": "mensuel",
+              "cible": "independant"
+            },
+            {
+              "nom": "Easy",
+              "prixMensuelEuros": 29.5,
+              "engagement": "mensuel",
+              "cible": "independant"
+            },
+            {
+              "nom": "Boost",
+              "prixMensuelEuros": 39.5,
+              "engagement": "mensuel",
+              "cible": "independant"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "periode": "202612",
           "source": "direct",
           "urlReleve": "https://www.anyti.me/fr/tarifs",
           "confiance": "basse",
@@ -3227,6 +3447,20 @@
       "offre": "offre complète",
       "de": "2024-10-15",
       "a": "2025-01-19",
+      "verdict": "offre absente du releve suivant : refonte de gamme ou extraction incomplete"
+    },
+    {
+      "banque": "Propulse by CA",
+      "offre": "start",
+      "de": "2026-11-01",
+      "a": "2026-12-01",
+      "verdict": "offre absente du releve suivant : refonte de gamme ou extraction incomplete"
+    },
+    {
+      "banque": "Propulse by CA",
+      "offre": "start+",
+      "de": "2026-11-01",
+      "a": "2026-12-01",
       "verdict": "offre absente du releve suivant : refonte de gamme ou extraction incomplete"
     },
     {
